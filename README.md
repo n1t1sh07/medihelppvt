@@ -18,6 +18,17 @@
 
 ---
 
+## My contributions (Nitish Gupta, [@n1t1sh07](https://github.com/n1t1sh07))
+
+This is a team project. The parts I built:
+
+- **Emergency SOS flow:** one-tap SOS using browser geolocation, nearby-hospital routing and email/SMS alerts.
+- **Real-time chat (Socket.io):** messaging with sent/delivered/read receipts, typing indicators, online status and message pagination.
+
+I developed these locally with the team, and the code was pushed to the team repository from another machine, so the commit history does not show my account.
+
+---
+
 ## Preview
 
 <p align="center">
